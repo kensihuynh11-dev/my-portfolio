@@ -1,0 +1,70 @@
+/* ====== Cấu hình cơ bản ====== */
+body {
+  scroll-behavior: smooth;
+}
+
+.section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease-out;
+}
+
+.section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+  font-weight: 500;
+}
+
+/* ====== Project Cards ====== */
+.project-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Back to Top ====== */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 768px) {
+  header .navbar-brand {
+    font-size: 1.2rem;
+  }
+}
+.progress {
+  height: 25px;
+  border-radius: 10px;
+  background-color: #e9ecef;
+}
+
+.progress-bar {
+  font-weight: bold;
+  transition: width 1s ease;
+}
+.left-btn {
+  display: block;     /* để nó chiếm nguyên hàng */
+  text-align: left;   /* căn chữ sang trái */
+  margin-left: 0;     /* đảm bảo không bị căn giữa */
+}
+.left-btn {
+  background-color: transparent !important; /* Xóa màu nền */
+  color: #f03dab !important; /* Giữ chữ màu đen (hoặc bạn đổi màu tuỳ thích) */
+  border: none; /* Xóa viền nếu có */
+  display: inline-block;
+  text-align: left; /* Canh nội dung bên trái */
+  margin-left: 0; /* Đảm bảo không bị lệch */
+}
